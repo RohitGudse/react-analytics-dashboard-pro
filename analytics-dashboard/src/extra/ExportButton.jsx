@@ -1,0 +1,1 @@
+export default ()=> <button onClick={()=>alert("Exported")}>Export</button>;
